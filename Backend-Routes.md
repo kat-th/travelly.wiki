@@ -1,4 +1,4 @@
-## API Endpoints
+## User Authentication
 
 | Method | Endpoint                             | Description                                           |
 |--------|--------------------------------------|-------------------------------------------------------|
