@@ -1,0 +1,1 @@
+<img width="742" alt="airbnb-db-schema" src="https://github.com/user-attachments/assets/fd12bcd4-2b6f-4c67-b5b3-f29cca5a0881" />
